@@ -112,7 +112,7 @@ A Context Tree consists of two types of nodes:
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/ChatIndex.git
+git clone https://github.com/VectifyAI/ChatIndex.git
 cd ChatIndex
 ```
 
@@ -158,7 +158,7 @@ messages = [
 tree.add(messages)
 
 # Save for later use
-tree.save('my_conversation.json')
+tree.save('my_conversation.json', save_conversation=True)
 tree.print_tree()
 
 # ============================================
